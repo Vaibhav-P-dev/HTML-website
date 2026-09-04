@@ -6,22 +6,92 @@
     <title>My first HTML website</title>
 </head>
 <body>
-    <h1>Vaibhav Parmar</h1>
-    <p> Hi this is me Vaibhav, I am currently pursuing BCA as I develop my skills in computer science for becoming a full stack developer.</p>
+    <header>
+    <h1>My Portfolio</h1>
+</header>
+<nav>
+    <a href="#About">About</a>
+    <a href="#Skills">Skills</a>
+    <a href="#Projects">Projects</a>
+    <a href="#Contact">Contact</a>
+</nav>
+<main>
     <img src="Image/images.png" alt="HTML">
-    <h2>My skills</h2>
+    <section id="About">
+        <h2>About Me</h2>
+        <p>
+            Hi,<br>
+            This is Vaibhav Parmar,a first year BCA student and this is my first website which i am making while learing full stack web development.
+        </p>
+    </section>  
+    <hr>  
+    <section id="skills"> 
+           <h2>My skills</h2>
     <ul>
         <li>C Programming</li>
         <li>C++ Programming</li>
         <li>HTML</li>
         <li>My SQL</li>
     </ul>
+    </section> 
+    <hr>
+    <section id="Projects">
+    <article>
+        <h3>Future Project 1</h3>
+        <p>
+            The first main project planned along the way is a complete front end based Portfolio website.
+        </p>
+    </article>
+    <article>
+        <h3>Future project 2</h3>
+        <p>
+            Not decided yet, but will be something which can show API integration.
+        </p>
+    </article>
+    </section>
+    <hr>
+    <section>
     <h2>My goals</h2>
     <ol>
         <li>Master full stack development</li>
         <li>Gain decent skills in DSA</li>
     </ol>
-    <a href="https://www.geeksforgeeks.org/">Geeks for Geeks</a>
+    </section>
+    <hr>
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Institution</th>
+            <th>Year</th>
+        </tr>
+        <tr>
+            <td>Vaibhav Parmar</td>
+            <td>Amity University</td>
+            <td>2026</td>
+        </tr>
+    </table>
+    <hr>
+    <form>
+        <label for="name">Name</label>
+        <input type="text" id="name"
+        placeholder="Enter name">
+        <br>
+        <label for="email">Email</label>
+        <input type="email" required id="email">
+        <br>
+        <button type="submit">Submit</button>
+    </form>
+    <hr>
+    <footer>
+         <p>2026 My first website</p>
+        <a href="https://github.com/Vaibhav-P-dev/HTML-website.git"></a>
+    
+    </footer>
+</main>
+   
+    
+    
+   
     
 
     
